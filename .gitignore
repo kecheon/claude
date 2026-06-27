@@ -1,0 +1,27 @@
+# 대화 기록 / 세션 (민감, 용량 큼)
+history.jsonl
+sessions/
+session-env/
+shell-snapshots/
+file-history/
+paste-cache/
+
+# 캐시 / 임시
+cache/
+downloads/
+backups/
+telemetry/
+mcp-needs-auth-cache.json
+
+# 플러그인 (Claude Code 자동 관리)
+plugins/
+
+# 프로젝트별 — memory/ 만 보존, 나머지 제외
+projects/**/*.jsonl
+projects/**/tasks/
+projects/**/tool-results/
+projects/**/subagents/
+
+# 기타 임시 파일
+.last-cleanup
+.last-update-result.json
